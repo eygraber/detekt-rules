@@ -1,9 +1,9 @@
 [versions]
-detekt = "2.0.0-alpha.6"
+detekt = "2.0.0-alpha.7"
 
 dokka = "2.3.0"
 
-conventions = "0.0.105"
+conventions = "0.0.106"
 
 kotlin = "2.4.21"
 

@@ -3,12 +3,13 @@ package com.eygraber.detekt.rules.style
 import com.eygraber.detekt.rules.common.test.hasStartSourceLocation
 import com.eygraber.detekt.rules.common.test.hasStartSourceLocations
 import dev.detekt.api.SourceLocation
+import dev.detekt.test.TestConfig
 import dev.detekt.test.assertj.assertThat
 import dev.detekt.test.lint
 import org.junit.Test
 
 class NewlineForMultilineCatchFinallyTest {
-  private val rule = NewlineForMultilineKeyword()
+  private val rule = NewlineForMultilineKeyword(TestConfig("autoCorrect" to false))
 
   @Test
   fun `no newline before finally should fail`() {
