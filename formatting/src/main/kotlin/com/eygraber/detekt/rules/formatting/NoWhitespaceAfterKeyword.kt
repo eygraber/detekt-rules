@@ -1,6 +1,7 @@
 package com.eygraber.detekt.rules.formatting
 
 import com.intellij.psi.PsiWhiteSpace
+import dev.detekt.api.AutoCorrectable
 import dev.detekt.api.Config
 import dev.detekt.api.Entity
 import dev.detekt.api.Finding
@@ -21,7 +22,8 @@ public class NoWhitespaceAfterKeyword(
 ) : Rule(
   config = ruleSetConfig,
   description = "Reports improper spacing around keywords",
-) {
+),
+  AutoCorrectable {
   private lateinit var workingFile: KtFile
   private lateinit var originalFile: KtFile
 

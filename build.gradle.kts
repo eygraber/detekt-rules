@@ -20,7 +20,7 @@ project.deleteRootBuildDirWhenCleaning()
 
 gradleConventionsDefaults {
   kotlin {
-    jvmTargetVersion = JvmTarget.JVM_11
+    jvmTargetVersion = JvmTarget.JVM_17
     explicitApiMode = ExplicitApiMode.Strict
   }
 }

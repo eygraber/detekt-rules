@@ -4,12 +4,13 @@ import com.eygraber.detekt.rules.common.test.IMPORT_ISE
 import com.eygraber.detekt.rules.common.test.hasStartSourceLocation
 import com.eygraber.detekt.rules.common.test.hasStartSourceLocations
 import dev.detekt.api.SourceLocation
+import dev.detekt.test.TestConfig
 import dev.detekt.test.assertj.assertThat
 import dev.detekt.test.lint
 import org.junit.Test
 
 class NoWhitespaceAfterCatchTest {
-  private val rule = NoWhitespaceAfterKeyword()
+  private val rule = NoWhitespaceAfterKeyword(TestConfig("autoCorrect" to false))
 
   @Test
   fun `whitespace between a catch keyword and the opening paren should fail`() {

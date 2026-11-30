@@ -1,12 +1,13 @@
 package com.eygraber.detekt.rules.formatting
 
 import com.eygraber.detekt.rules.common.test.hasStartSourceLocation
+import dev.detekt.test.TestConfig
 import dev.detekt.test.assertj.assertThat
 import dev.detekt.test.lint
 import org.junit.Test
 
 class NoWhitespaceAfterWhenTest {
-  private val rule = NoWhitespaceAfterKeyword()
+  private val rule = NoWhitespaceAfterKeyword(TestConfig("autoCorrect" to false))
 
   @Test
   fun `whitespace between a when keyword with a reference subject and the opening paren should fail`() {

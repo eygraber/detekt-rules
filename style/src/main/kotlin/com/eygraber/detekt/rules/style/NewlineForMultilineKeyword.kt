@@ -2,6 +2,7 @@ package com.eygraber.detekt.rules.style
 
 import com.intellij.psi.PsiElement
 import com.intellij.psi.impl.source.tree.PsiWhiteSpaceImpl
+import dev.detekt.api.AutoCorrectable
 import dev.detekt.api.Config
 import dev.detekt.api.Entity
 import dev.detekt.api.Finding
@@ -18,7 +19,8 @@ public class NewlineForMultilineKeyword(
 ) : Rule(
   config = ruleSetConfig,
   description = "Multiline keyword was found that was not on a new line.",
-) {
+),
+  AutoCorrectable {
   private lateinit var workingFile: KtFile
   private lateinit var originalFile: KtFile
 
